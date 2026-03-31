@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Dataillam — Our story, mission, values, and the team driving strategic business development for SMEs." />
+  <meta name="theme-color" content="#CC0000" />
+  <title>About — Dataillam BDaaS</title>
+  <link rel="icon" href="../img/Without BG Without Name.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Vesper+Libre:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/about.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+
+<body data-theme="light">
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div id="progress-bar" aria-hidden="true"></div>
+  <div class="cursor cursor--dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor cursor--ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Primary">
+      <div class="nav-inner">
+
+        <!-- ══ BRAND / LOGO ══
+             Replace ../img/your-logo.png with your actual logo file path.
+             To resize: change --brand-logo-h in about.css (default 38px).        -->
+        <a class="brand" href="home.html" aria-label="Dataillam home">
+          <img
+            src="../img/Without BG Without Name.png"
+            alt="Dataillam logo"
+            class="brand-logo"
+          />
+          <div class="brand-text">
+            <div class="brand-main">DATA<span class="i-red">i</span>LLAM</div>
+            <div class="brand-sub">PRIVATE LIMITED</div>
+          </div>
+        </a>
+        <!-- ══ END BRAND ══ -->
+
+        <nav class="nav-links" aria-label="Site sections">
+          <a href="home.html">Home</a>
+          <a href="about.html" class="active">About</a>
+          <a href="service.html">Service</a>
+          <a href="career.html">Careers</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-cta"><a href="contact.html" class="btn-join">Join Now</a></div>
+        <button class="ham ms-auto" id="hamBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+          <span class="ham-bar"></span><span class="ham-bar"></span><span class="ham-bar"></span>
+        </button>
+      </div>
+      <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile navigation">
+        <a href="home.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="service.html">Service</a>
+        <a href="career.html">Careers</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn-join btn-join--mobile mt-2">Join Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb-bar" aria-label="Breadcrumb">
+    <div class="breadcrumb-inner">
+      <span class="bc-item"><a href="home.html">Home</a></span>
+      <span class="bc-sep">›</span>
+      <span class="bc-item active" aria-current="page">About</span>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" id="about-hero" aria-label="About hero">
+      <div class="page-hero-blob page-hero-blob--a" aria-hidden="true"></div>
+      <div class="page-hero-blob page-hero-blob--b" aria-hidden="true"></div>
+      <div class="page-hero-grid" aria-hidden="true"></div>
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-6" id="pageHeroCopy">
+            <div class="page-hero-eyebrow" id="pageHeroEyebrow"><span class="dot"></span> Our Story &amp; Purpose</div>
+            <h1 class="page-hero-title" id="pageHeroTitle">Driving Growth for<br /><em>Forward-Thinking</em> SMEs &amp; Startups</h1>
+            <p class="page-hero-body" id="pageHeroBody">We are not consultants. We are not an agency. We are your embedded growth partner — designing, building, and operating the business development engine your company needs to scale.</p>
+            <p class="page-hero-support" id="pageHeroSupport">From founding in 2020 to pioneering Business Development as a Service — Dataillam is on a mission to make BD a standalone global industry.</p>
+            <div class="hero-cta-row">
+              <a href="contact.html" class="btn-primary-red">Talk to Our Team <i class="bi bi-arrow-right"></i></a>
+              <a href="service.html" class="btn-outline-ink">Our Services <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-6" id="pageHeroVisual">
+            <div class="page-hero-visual">
+              <div class="hero-3d-scene">
+                <div class="about-hero-frame" role="img" aria-label="Dataillam team at work">
+                  <div class="hero-depth-card" aria-hidden="true"></div>
+                  <div class="about-hero-img">
+                     <img src="../img/Gemini_Generated_Image_8z6rca8z6rca8z6r - Edited - Edited.png" alt="" id="image-1">
+                  </div>
+                </div>
+                <div class="hero-float-badge hero-float-badge--tl" aria-hidden="true">
+                  <i class="bi bi-award-fill"></i>
+                  <div><div class="badge-title">Award-Winning</div><div class="badge-sub">BDaaS Firm</div></div>
+                </div>
+                <div class="hero-float-badge hero-float-badge--br" aria-hidden="true">
+                  <i class="bi bi-shield-fill-check"></i>
+                  <div><div class="badge-title">Trusted by 50+</div><div class="badge-sub">SMEs Globally</div></div>
+                </div>
+                <div class="hero-float-badge hero-float-badge--mid" aria-hidden="true">
+                  <i class="bi bi-graph-up-arrow"></i>
+                  <div><div class="badge-title">+38% Growth</div><div class="badge-sub">Year on Year</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-skew" aria-hidden="true"></div>
+
+    <!-- COMPANY STORY — TIMELINE -->
+    <section class="story-section" id="story" aria-label="Our Story">
+      <div class="container">
+        <div class="story-intro reveal">
+          <p class="section-label justify-content-center">Our Track Record</p>
+          <h2 class="section-h2 text-center">Built on Experience,<br />Driven by Results</h2>
+          <p class="section-sub text-center mx-auto">From our first startup partnership in 2020 to a full-stack BDaaS model serving both startups and SMEs — every milestone has sharpened our approach and deepened our results.</p>
+        </div>
+        <div class="timeline" role="list">
+          <div class="tl-row" role="listitem">
+            <div class="tl-left">
+              <div class="tl-card">
+                <div class="tl-tag"><i class="bi bi-flag-fill"></i> Feb 2020 — Founded</div>
+                <h3 class="tl-title">DATAiLLAM is Established</h3>
+                <p class="tl-body">Dataillam was founded with a singular conviction: that Business Development is broken — and that Indian B2B companies deserve more than tactical advice and campaign-only agencies.</p>
+              </div>
+            </div>
+            <div class="tl-node" aria-hidden="true"><div class="tl-node-dot"></div><div class="tl-node-year">2020</div></div>
+            <div class="tl-empty"></div>
+          </div>
+          <div class="tl-row" role="listitem">
+            <div class="tl-empty"></div>
+            <div class="tl-node" aria-hidden="true"><div class="tl-node-dot"></div><div class="tl-node-year">Jul '20</div></div>
+            <div class="tl-right">
+              <div class="tl-card">
+                <div class="tl-tag"><i class="bi bi-rocket-fill"></i> July 2020 — Model 1 Launched</div>
+                <h3 class="tl-title">A Foyer for Startups</h3>
+                <p class="tl-body">We launched our first model as an extended sales partner for B2B product-based startups — executing lead generation, business meetings, and pipeline building. We partnered with 17 startups in this phase.</p>
+              </div>
+            </div>
+          </div>
+          <div class="tl-row" role="listitem">
+            <div class="tl-left">
+              <div class="tl-card">
+                <div class="tl-tag"><i class="bi bi-layers-fill"></i> Dec 2023 — Model 2 Launched</div>
+                <h3 class="tl-title">Developing SMEs into MNCs</h3>
+                <p class="tl-body">Recognizing that established businesses faced a deeper problem, we built Model 2 — focused on internal restructuring, management alignment, and revenue architecture. We partnered with 10 SME companies.</p>
+              </div>
+            </div>
+            <div class="tl-node" aria-hidden="true"><div class="tl-node-dot"></div><div class="tl-node-year">2023</div></div>
+            <div class="tl-empty"></div>
+          </div>
+          <div class="tl-row tl-row--active" role="listitem">
+            <div class="tl-empty"></div>
+            <div class="tl-node" aria-hidden="true"><div class="tl-node-dot"></div><div class="tl-node-year">Now</div></div>
+            <div class="tl-right">
+              <div class="tl-card">
+                <div class="tl-tag"><i class="bi bi-lightning-fill"></i> April 2026 — Final Model</div>
+                <h3 class="tl-title">BDaaS — Business Development as a Service</h3>
+                <p class="tl-body">Both models evolved into one unified framework: BDaaS. Two tracks — BDaaS Launch for startups, BDaaS Scale for SMEs — with one objective: institutionalize Business Development as the growth engine of every company we touch.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-skew" aria-hidden="true"></div>
+
+    <!-- WHAT DATAILLAM IS -->
+    <section class="what-section" id="what" aria-label="What Dataillam Is">
+      <div class="container">
+        <div class="what-grid">
+
+          <!-- GRID 1: Title + 3 feature cards -->
+          <div class="what-left">
+            <div class="reveal">
+              <p class="section-label">What Dataillam Is</p>
+              <h2 class="section-h2">BDaaS — Not<br /><em>Consulting. Not<br />Marketing.</em></h2>
+              <p class="section-sub">BDaaS is a structured growth ownership model where an external institutional partner builds, operates, and systemizes business development inside an organization.</p>
+            </div>
+
+            <div class="what-cards">
+              <div class="what-card reveal" tabindex="0">
+                <div class="what-card-icon" aria-hidden="true"><i class="bi bi-diagram-3-fill"></i></div>
+                <div class="what-card-body">
+                  <div class="what-card-title">Design Revenue Engines</div>
+                  <p class="what-card-desc">We architect end-to-end revenue systems — from pipeline structure to deal stages — that operate independently of any single person.</p>
+                </div>
+              </div>
+              <div class="what-card reveal" tabindex="0">
+                <div class="what-card-icon" aria-hidden="true"><i class="bi bi-send-fill"></i></div>
+                <div class="what-card-body">
+                  <div class="what-card-title">Structure GTM Frameworks</div>
+                  <p class="what-card-desc">We define your go-to-market motion, positioning, and outreach — turning scattered tactics into a coordinated, repeatable launch system.</p>
+                </div>
+              </div>
+              <div class="what-card reveal" tabindex="0">
+                <div class="what-card-icon" aria-hidden="true"><i class="bi bi-people-fill"></i></div>
+                <div class="what-card-body">
+                  <div class="what-card-title">Align Leadership &amp; Reduce Founder Dependency</div>
+                  <p class="what-card-desc">We institutionalize processes and align departments so growth is no longer dependent on the founder being the bottleneck.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- GRID 2: Single image card -->
+          <div class="what-right reveal">
+
+            <!-- Floating badge top-right -->
+            <div class="what-float-badge" aria-hidden="true">
+              <i class="bi bi-star-fill"></i>
+              <div><div class="wfb-title">Top Rated</div><div class="wfb-sub">BDaaS Provider</div></div>
+            </div>
+
+            <!-- ══ SINGLE IMAGE CARD ══
+                 Replace ../img/your-what-image.jpg with your actual image path.
+                 The image fills the top area of the card; caption sits below.   -->
+            <div class="what-single-card">
+              <div class="wsc-photo">
+                <img
+                  src="../img/Gemini_Generated_Image_gn1zeegn1zeegn1z (1).png"
+                  alt="Dataillam team embedded in client business"
+                  class="wsc-img"
+                />
+              </div>
+              <div class="cs-caption">
+                <div class="cs-caption-title">Embedded In Your Business</div>
+                <p class="cs-caption-body">Our operators don't advise from the outside — they sit inside your business, own the GTM motion, and drive results from within.</p>
+              </div>
+            </div>
+            <!-- ══ END SINGLE IMAGE CARD ══ -->
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-skew divider-skew--rev divider-skew--white divider-skew--ink-bg" aria-hidden="true"></div>
+
+    <!-- TEAM -->
+    <section class="team-section" id="team" aria-label="Our Team">
+      <div class="container">
+        <div class="team-header reveal">
+          <p class="section-label justify-content-center">The People Behind It</p>
+          <h2 class="section-h2">Meet the Team</h2>
+          <p class="section-sub mx-auto">Experienced operators, strategists, and builders who have been in the rooms, run the numbers, and closed the deals.</p>
+        </div>
+        <div class="team-grid">
+          <article class="team-card reveal" tabindex="0">
+            <div class="team-card-photo">
+              <i class="bi bi-person-circle"></i>
+              <div class="tc-overlay">
+                <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+              </div>
+            </div>
+            <div class="team-card-body">
+              <div class="tc-name">Khalid Al-Rashid</div>
+              <div class="tc-role">Founder &amp; Head of BD</div>
+              <p class="tc-bio">20+ years driving B2B growth across MENA. Built and scaled BD functions for Fortune 500s before founding Dataillam.</p>
+              <div class="tc-tags">
+                <span class="tc-tag">Go-to-Market</span>
+                <span class="tc-tag">Enterprise Sales</span>
+                <span class="tc-tag">MENA</span>
+              </div>
+            </div>
+          </article>
+          <article class="team-card reveal" tabindex="0">
+            <div class="team-card-photo">
+              <i class="bi bi-person-circle"></i>
+              <div class="tc-overlay">
+                <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+              </div>
+            </div>
+            <div class="team-card-body">
+              <div class="tc-name">Sara Naguib</div>
+              <div class="tc-role">Brand &amp; Market Strategy</div>
+              <p class="tc-bio">Former brand director at a top-tier consultancy. Specialises in positioning SMEs for premium market entry and category leadership.</p>
+              <div class="tc-tags">
+                <span class="tc-tag">Brand Strategy</span>
+                <span class="tc-tag">Positioning</span>
+                <span class="tc-tag">Messaging</span>
+              </div>
+            </div>
+          </article>
+          <article class="team-card reveal" tabindex="0">
+            <div class="team-card-photo">
+              <i class="bi bi-person-circle"></i>
+              <div class="tc-overlay">
+                <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+              </div>
+            </div>
+            <div class="team-card-body">
+              <div class="tc-name">Omar Selim</div>
+              <div class="tc-role">Partnerships &amp; Ecosystems</div>
+              <p class="tc-bio">Ecosystem architect with a network spanning retail, hospitality, and tech. Closed landmark partnership deals with global brands.</p>
+              <div class="tc-tags">
+                <span class="tc-tag">Partnerships</span>
+                <span class="tc-tag">Ecosystems</span>
+                <span class="tc-tag">Channels</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MISSION & VISION -->
+    <section class="mission-section" id="mission" aria-label="Mission and Vision">
+      <div class="container">
+        <div class="text-center mb-5 reveal">
+          <p class="section-label justify-content-center">Mission &amp; Vision</p>
+          <h2 class="section-h2">Everything We Do Is Anchored to One Purpose: Creating the Conditions for Businesses to Grow at the Deepest Level.</h2>
+        </div>
+        <div class="mission-cols">
+          <div class="mission-card reveal" tabindex="0">
+            <div class="mc-icon" aria-hidden="true"><i class="bi bi-bullseye"></i></div>
+            <h3 class="mc-title">Our Mission</h3>
+            <p class="mc-body">To institutionalize Business Development as a structured, outcome-driven function inside growth-stage startups and SMEs — replacing reactive, founder-led chaos with engineered, scalable growth systems.</p>
+          </div>
+          <div class="mission-card reveal" tabindex="0">
+            <div class="mc-icon" aria-hidden="true"><i class="bi bi-eye"></i></div>
+            <h3 class="mc-title">Our Vision</h3>
+            <p class="mc-body">To establish Business Development as a standalone global industry. Dataillam will be its defining authority — not through service delivery, but through category leadership.</p>
+          </div>
+          <div class="mission-card reveal" tabindex="0">
+            <div class="mc-icon" aria-hidden="true"><i class="bi bi-layers"></i></div>
+            <h3 class="mc-title">Our Approach</h3>
+            <p class="mc-body">We embed inside your organization as a structured growth partner. We design your revenue engine, operate your GTM, align your leadership, and build the systems that let your business grow without you becoming the bottleneck.</p>
+          </div>
+          <div class="mission-card reveal" tabindex="0">
+            <div class="mc-icon" aria-hidden="true"><i class="bi bi-patch-check"></i></div>
+            <h3 class="mc-title">Our Promise</h3>
+            <p class="mc-body">We don't hand over slide decks and walk away. We own execution. Every client engagement is guided by real-time operator judgment — not anonymous advisory deliverables. Your growth is our responsibility.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-skew divider-skew--rev divider-skew--white" aria-hidden="true"></div>
+
+    <!-- CTA BANNER -->
+    <section class="cta-section" id="cta" aria-label="Call to action">
+      <div class="cta-blob cta-blob--a" aria-hidden="true"></div>
+      <div class="cta-blob cta-blob--b" aria-hidden="true"></div>
+      <div class="container">
+        <div class="cta-inner reveal">
+          <div class="cta-eyebrow"><span class="eyebrow-dot"></span> Ready to Scale?</div>
+          <h2 class="cta-h2">Let's Build Your<br /><span>Growth Engine</span> Together</h2>
+          <p class="cta-p">Join 50+ ambitious SMEs who have partnered with Dataillam to break through growth plateaus and build sustainable, scalable businesses.</p>
+          <div class="cta-btns">
+            <a href="home.html#contact" class="btn-cta-white">Start a Conversation <i class="bi bi-arrow-right"></i></a>
+            <a href="service.html" class="btn-cta-outline">Explore Services <i class="bi bi-grid"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 ft-col-brand">
+          <a class="brand mb-3" href="home.html" aria-label="Dataillam home" style="text-decoration:none;">
+            <div class="brand-text">
+              <div class="brand-main" style="font-family:var(--font-v); font-size:1.15rem; font-weight:900; color:var(--ink); text-transform:uppercase;">DATA<span class="i-red">i</span>LLAM</div>
+              <div class="brand-sub" style="font-family:var(--font-b); font-size:0.65rem; font-weight:700; color:var(--ink); text-transform:uppercase; letter-spacing:0.15em; margin-top:1px; opacity:0.9;">PRIVATE LIMITED</div>
+            </div>
+          </a>
+          <p class="ft-tagline">Business Development As A Service</p>
+          <p class="ft-desc">Dataillam is a Professional Services Firm offering Business Development As A Service (BDaaS).</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h3 class="ft-col-h">Explore</h3>
+          <ul class="ft-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Teams</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h3 class="ft-col-h">Support</h3>
+          <ul class="ft-links">
+            <li><a href="#">Privacy &amp; Policy</a></li>
+            <li><a href="#">Terms &amp; Conditions</a></li>
+            <li><a href="#">FAQ's</a></li>
+            <li><a href="#">Support Center</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h3 class="ft-col-h">Company</h3>
+          <ul class="ft-links">
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Updates</a></li>
+            <li><a href="#">Job</a></li>
+            <li><a href="#">Announce</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ft-bar">
+        <p class="ft-copy">Copyright &copy; 2025 designed by Deeraj</p>
+        <a href="mailto:hello@dataillam.com" class="ft-email"><i class="bi bi-envelope"></i> hello@dataillam.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="btt" id="btt" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/about.js"></script>
+</body>
+</html>
